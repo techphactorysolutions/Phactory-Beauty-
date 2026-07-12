@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#fff8f7" />
+  <meta name="description" content="Phactory Beauty helps you compare, learn about, rank, and shop for beauty and grooming products." />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Phactory Beauty" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+  <link rel="stylesheet" href="./styles.css" />
+  <title>Phactory Beauty</title>
+</head>
+<body>
+  <noscript>
+    <div class="noscript">Phactory Beauty requires JavaScript to run.</div>
+  </noscript>
+
+  <div id="app" class="app-shell" aria-live="polite">
+    <header class="topbar">
+      <div class="brand-lockup" role="button" tabindex="0" data-route="home" aria-label="Go to home">
+        <div class="brand-mark" aria-hidden="true">PB</div>
+        <div>
+          <div class="brand-name">Phactory Beauty</div>
+          <div class="brand-tagline">Compare. Learn. Shop.</div>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button class="icon-button" id="searchButton" aria-label="Search products">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 21-4.35-4.35m2.1-5.4a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0Z"/></svg>
+        </button>
+        <button class="icon-button" id="themeButton" aria-label="Toggle appearance">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v2m0 14v2M3 12h2m14 0h2M5.64 5.64l1.42 1.42m9.88 9.88 1.42 1.42M18.36 5.64l-1.42 1.42M7.06 16.94l-1.42 1.42"/><circle cx="12" cy="12" r="4"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <main id="mainView" class="main-view" tabindex="-1"></main>
+
+    <nav class="bottom-nav" aria-label="Primary navigation">
+      <button class="nav-item active" data-route="home" aria-label="Home">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 11 9-8 9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9Z"/></svg>
+        <span>Home</span>
+      </button>
+      <button class="nav-item" data-route="explore" aria-label="Explore">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2.2 4.8-4.8 2.2 2.2-4.8 4.8-2.2Z"/></svg>
+        <span>Explore</span>
+      </button>
+      <button class="nav-item" data-route="compare" aria-label="Compare">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16M17 4v16M4 7h6M14 17h6"/></svg>
+        <span>Compare</span>
+        <span id="compareBadge" class="nav-badge hidden">0</span>
+      </button>
+      <button class="nav-item" data-route="lists" aria-label="Lists">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg>
+        <span>Lists</span>
+      </button>
+      <button class="nav-item" data-route="learn" aria-label="Learn">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11v16H6.5A2.5 2.5 0 0 0 4 21.5v-16ZM20 5.5A2.5 2.5 0 0 0 17.5 3H13v16h4.5A2.5 2.5 0 0 1 20 21.5v-16Z"/></svg>
+        <span>Learn</span>
+      </button>
+    </nav>
+  </div>
+
+  <div id="modalRoot"></div>
+  <div id="toastRoot" class="toast-root" aria-live="assertive" aria-atomic="true"></div>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

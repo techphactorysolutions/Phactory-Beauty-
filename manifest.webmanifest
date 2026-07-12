@@ -1,0 +1,23 @@
+{
+  "name": "Phactory Beauty",
+  "short_name": "Phactory Beauty",
+  "description": "Compare, learn about, rank, and shop for beauty and grooming products.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone"],
+  "orientation": "portrait-primary",
+  "background_color": "#fff8f7",
+  "theme_color": "#fff8f7",
+  "categories": ["beauty", "shopping", "lifestyle", "education"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Explore Products", "short_name": "Explore", "url": "./#explore", "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Compare Products", "short_name": "Compare", "url": "./#compare", "icons": [{ "src": "./icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
